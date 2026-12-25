@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { calcStreak, monthlyTotals, topLanguages } from './metrics.mjs'
+import { calcStreak, monthlyTotals, parseList, topLanguages } from './metrics.mjs'
 import { renderActivity, renderLanguages, renderStreak } from './render-cards.mjs'
 import { renderStats } from './render-stats.mjs'
 
@@ -39,6 +39,7 @@ query($login: String!, $after: String) {
     repositoriesContributedTo(first: 1, contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY]) { totalCount }
     repositories(first: 100, after: $after, ownerAffiliations: OWNER, isFork: false) {
       nodes {
+        name
         stargazerCount
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name color } } }
       }
@@ -95,7 +96,12 @@ write('stats.svg', renderStats({
   reviews: c.totalPullRequestReviewContributions,
   followers: user.followers.totalCount,
 }))
-write('languages.svg', renderLanguages(topLanguages(repos)))
+// 言語の集計から外すリポジトリ・言語（リポジトリの変数 STATS_EXCLUDE_REPOS / STATS_EXCLUDE_LANGUAGES。カンマ区切り）
+const languageOptions = {
+  excludeRepos: parseList(process.env.STATS_EXCLUDE_REPOS),
+  excludeLanguages: parseList(process.env.STATS_EXCLUDE_LANGUAGES),
+}
+write('languages.svg', renderLanguages(topLanguages(repos, 6, languageOptions)))
 write('streak.svg', renderStreak(streak))
 write('activity.svg', renderActivity(monthlyTotals(dayList, streak.lastDate ?? now.toISOString().slice(0, 10))))
 console.log(`profile/*.svg を更新しました（${login}）`)

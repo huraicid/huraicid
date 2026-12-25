@@ -1,12 +1,12 @@
 # プロフィールの統計カード（profile/stats.svg）を作り直す。
-# 毎日 1 回と、手動実行（Actions → Update stats → Run workflow）で動く。
+# 1 時間ごとと、手動実行（Actions → Update stats → Run workflow）で動く。
 # 非公開リポジトリの活動も数えたいときは、Secrets に STATS_TOKEN（本人の PAT）を登録する。
 # 無いときは GITHUB_TOKEN で動き、公開分だけを数える。
 name: Update stats
 
 on:
   schedule:
-    - cron: '17 19 * * *'   # 毎日 04:17（日本時間）
+    - cron: '17 * * * *'   # 毎時 17 分
   workflow_dispatch:
   push:
     paths:

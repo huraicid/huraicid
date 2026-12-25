@@ -1,9 +1,9 @@
 // 統計カード（SVG）を描く。ネットワークには出ない（取得は build-stats.mjs）。
 
-const THEME = { bg: '#1a1b27', border: '#e4e2e2', title: '#70a5fd', text: '#38bdae', icon: '#bf91f3' }
+export const THEME = { bg: '#1a1b27', border: '#e4e2e2', title: '#70a5fd', text: '#38bdae', icon: '#bf91f3' }
 
-const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
-const fmt = (n) => new Intl.NumberFormat('en-US').format(n)
+export const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
+export const fmt = (n) => new Intl.NumberFormat('en-US').format(n)
 
 // ランクの計算は、github-readme-stats（MIT）の方式にならった自前の実装。
 // 各指標を、中央値を基準に 0〜1 の値にして、重みをつけて平均し、上位何 % かを求める。

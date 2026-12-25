@@ -1,4 +1,4 @@
-# プロフィールの統計カード（profile/stats.svg）を作り直す。
+# プロフィールの統計カード（profile/*.svg）を作り直す。
 # 1 時間ごとと、手動実行（Actions → Update stats → Run workflow）で動く。
 # 非公開リポジトリの活動も数えたいときは、Secrets に STATS_TOKEN（本人の PAT）を登録する。
 # 無いときは GITHUB_TOKEN で動き、公開分だけを数える。
@@ -32,7 +32,7 @@ jobs:
           node-version: 24
 
       - name: テスト
-        run: node --test scripts/render-stats.test.mjs
+        run: node --test "scripts/*.test.mjs"
 
       - name: 統計を取得して SVG を作る
         env:
@@ -41,12 +41,12 @@ jobs:
 
       - name: 変更があればコミットする
         run: |
-          if git diff --quiet -- profile/stats.svg && [ -z "$(git ls-files --others --exclude-standard -- profile/stats.svg)" ]; then
+          if git diff --quiet -- profile && [ -z "$(git ls-files --others --exclude-standard -- profile)" ]; then
             echo "変更なし"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg
+          git add profile
           git commit -m "統計カードを更新する"
           git push

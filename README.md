@@ -1,6 +1,9 @@
 ### 📊GitHub Status 📋
 <!-- Repository Status -->
 ![github stats](./profile/stats.svg)
+![contribution streak](./profile/streak.svg)
+![contributions per month](./profile/activity.svg)
+![most used languages](./profile/languages.svg)
 
 
 <!--

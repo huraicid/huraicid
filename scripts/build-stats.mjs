@@ -29,7 +29,8 @@ const gql = async (query, variables) => {
 const QUERY = `
 query($login: String!, $after: String) {
   user(login: $login) {
-    contributionsCollection { totalCommitContributions restrictedContributionsCount }
+    contributionsCollection { totalCommitContributions restrictedContributionsCount totalPullRequestReviewContributions }
+    followers { totalCount }
     pullRequests { totalCount }
     issues { totalCount }
     repositoriesContributedTo(first: 1, contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY]) { totalCount }
@@ -59,6 +60,8 @@ const svg = renderStats({
   prs: user.pullRequests.totalCount,
   issues: user.issues.totalCount,
   contributedTo: user.repositoriesContributedTo.totalCount,
+  reviews: c.totalPullRequestReviewContributions,
+  followers: user.followers.totalCount,
 })
 mkdirSync(dirname(OUT), { recursive: true })
 writeFileSync(OUT, svg)

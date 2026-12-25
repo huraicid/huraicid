@@ -1,6 +1,6 @@
 ### 📊GitHub Status 📋
 <!-- Repository Status -->
-![github stats](https://github-readme-stats-huraicid.vercel.app/api/?username=huraicid&theme=tokyonight&count_private=true")
+![github stats](./profile/stats.svg)
 
 
 <!--

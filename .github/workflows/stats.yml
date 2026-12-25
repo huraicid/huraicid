@@ -37,6 +37,9 @@ jobs:
       - name: 統計を取得して SVG を作る
         env:
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          # 言語の集計から外すもの（Settings → Secrets and variables → Actions → Variables。カンマ区切り）
+          STATS_EXCLUDE_REPOS: ${{ vars.STATS_EXCLUDE_REPOS }}
+          STATS_EXCLUDE_LANGUAGES: ${{ vars.STATS_EXCLUDE_LANGUAGES }}
         run: node scripts/build-stats.mjs
 
       - name: 変更があればコミットする

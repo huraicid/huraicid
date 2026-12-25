@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { calcStreak, monthlyTotals, topLanguages } from './metrics.mjs'
+import { calcStreak, monthlyTotals, parseList, topLanguages } from './metrics.mjs'
 import { renderActivity, renderLanguages, renderStreak } from './render-cards.mjs'
 
 const d = (date, count) => ({ date, count })
@@ -69,4 +69,30 @@ test('カードが SVG として出力される', () => {
   assert.match(streak, /Jan 1, 2026/)
   const act = renderActivity(monthlyTotals([d('2026-01-01', 5)], '2026-01-31'))
   assert.equal((act.match(/<rect /g) ?? []).length, 13)
+})
+
+test('言語: 指定したリポジトリを集計から外す（大文字小文字は無視）', () => {
+  const repos = [
+    { name: 'Unity-Game', languages: { edges: [{ size: 9000, node: { name: 'C#', color: '#178600' } }] } },
+    { name: 'tools', languages: { edges: [{ size: 1000, node: { name: 'Java', color: '#b07219' } }] } },
+  ]
+  const l = topLanguages(repos, 6, { excludeRepos: parseList(' unity-game ,') })
+  assert.deepEqual(l.map(x => x.name), ['Java'])
+  assert.equal(l[0].percent, 100)
+})
+
+test('言語: 指定した言語を集計から外す', () => {
+  const repos = [{ name: 'a', languages: { edges: [{ size: 900, node: { name: 'HLSL', color: null } }, { size: 100, node: { name: 'Vue', color: '#41b883' } }] } }]
+  const l = topLanguages(repos, 6, { excludeLanguages: parseList('hlsl') })
+  assert.deepEqual(l.map(x => x.name), ['Vue'])
+})
+
+test('言語: 全部外すと空になる', () => {
+  const repos = [{ name: 'a', languages: { edges: [{ size: 1, node: { name: 'C#', color: null } }] } }]
+  assert.deepEqual(topLanguages(repos, 6, { excludeRepos: parseList('a') }), [])
+})
+
+test('リストの解析: 未設定でも空の集合', () => {
+  assert.equal(parseList(undefined).size, 0)
+  assert.equal(parseList('').size, 0)
 })

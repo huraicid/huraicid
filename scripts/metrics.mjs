@@ -57,11 +57,19 @@ export const monthlyTotals = (days, endDate, months = 12) => {
 
 const SAFE_COLOR = /^#[0-9a-fA-F]{6}$/
 
-/** repos: GraphQL の repositories.nodes。言語ごとのバイト数を合算し、上位 limit 件と「その他」にまとめる */
-export const topLanguages = (repos, limit = 6) => {
+/** 'a, B ,,c' → Set { 'a', 'b', 'c' }（空白と大文字小文字を無視する） */
+export const parseList = (text) => new Set(String(text ?? '').split(',').map(v => v.trim().toLowerCase()).filter(Boolean))
+
+/**
+ * repos: GraphQL の repositories.nodes。言語ごとのバイト数を合算し、上位 limit 件と「その他」にまとめる。
+ * excludeRepos: 集計から外すリポジトリ名の Set（小文字）。excludeLanguages: 外す言語名の Set（小文字）。
+ */
+export const topLanguages = (repos, limit = 6, { excludeRepos = new Set(), excludeLanguages = new Set() } = {}) => {
   const sizes = new Map()
   for (const repo of repos) {
+    if (excludeRepos.has(String(repo.name ?? '').toLowerCase())) continue
     for (const edge of repo.languages?.edges ?? []) {
+      if (excludeLanguages.has(edge.node.name.toLowerCase())) continue
       const prev = sizes.get(edge.node.name) ?? { size: 0, color: edge.node.color }
       sizes.set(edge.node.name, { size: prev.size + edge.size, color: prev.color ?? edge.node.color })
     }

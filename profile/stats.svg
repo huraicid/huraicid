@@ -13,9 +13,9 @@
     <text x="25" y="75" class="label">Total Stars Earned:</text>
     <text x="260" y="75" class="value" text-anchor="end">1</text>
     <text x="25" y="100" class="label">Total Commits (last year):</text>
-    <text x="260" y="100" class="value" text-anchor="end">879</text>
+    <text x="260" y="100" class="value" text-anchor="end">882</text>
     <text x="25" y="125" class="label">Total PRs:</text>
-    <text x="260" y="125" class="value" text-anchor="end">167</text>
+    <text x="260" y="125" class="value" text-anchor="end">169</text>
     <text x="25" y="150" class="label">Total Issues:</text>
     <text x="260" y="150" class="value" text-anchor="end">160</text>
     <text x="25" y="175" class="label">Contributed to (last year):</text>
@@ -23,7 +23,7 @@
   </g>
   <g aria-label="Rank B">
     <circle cx="375" cy="106" r="40" fill="none" stroke="#bf91f3" stroke-opacity="0.2" stroke-width="6"/>
-    <circle cx="375" cy="106" r="40" fill="none" stroke="#70a5fd" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="134.14" transform="rotate(-90 375 106)"/>
+    <circle cx="375" cy="106" r="40" fill="none" stroke="#70a5fd" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="133.94" transform="rotate(-90 375 106)"/>
     <text x="375" y="116" class="rank" text-anchor="middle">B</text>
   </g>
 </svg>

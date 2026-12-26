@@ -11,7 +11,7 @@
   <rect x="0.5" y="0.5" width="449" height="169" rx="4.5" fill="#1a1b27" stroke="#e4e2e2" stroke-opacity="0.2"/>
   <text x="25" y="35" class="head">Contribution Streak</text>
   <g>
-    <text x="80" y="88" class="value" text-anchor="middle" style="font-size:28px">2,690</text>
+    <text x="80" y="88" class="value" text-anchor="middle" style="font-size:28px">2,695</text>
     <text x="80" y="112" class="label" text-anchor="middle">Total Contributions</text>
     <text x="80" y="132" class="sub" text-anchor="middle">Jan 1, 2021</text>
     <text x="80" y="148" class="sub" text-anchor="middle">- Dec 26, 2026</text>

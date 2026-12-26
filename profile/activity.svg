@@ -11,41 +11,41 @@
   <rect x="0.5" y="0.5" width="449" height="199" rx="4.5" fill="#1a1b27" stroke="#e4e2e2" stroke-opacity="0.2"/>
   <text x="25" y="35" class="head">Contributions per Month</text>
   <g>
-    <rect x="25.00" y="153.57" width="22" height="11.43" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="36.00" y="148.57" class="sub" text-anchor="middle">47</text>
+    <rect x="25.00" y="154.15" width="22" height="10.85" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="36.00" y="149.15" class="sub" text-anchor="middle">47</text>
     <text x="36.00" y="183" class="sub" text-anchor="middle">Jan</text>
-    <rect x="59.36" y="159.41" width="22" height="5.59" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="70.36" y="154.41" class="sub" text-anchor="middle">23</text>
+    <rect x="59.36" y="159.69" width="22" height="5.31" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="70.36" y="154.69" class="sub" text-anchor="middle">23</text>
     <text x="70.36" y="183" class="sub" text-anchor="middle">Feb</text>
-    <rect x="93.73" y="156.97" width="22" height="8.03" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="104.73" y="151.97" class="sub" text-anchor="middle">33</text>
+    <rect x="93.73" y="157.38" width="22" height="7.62" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="104.73" y="152.38" class="sub" text-anchor="middle">33</text>
     <text x="104.73" y="183" class="sub" text-anchor="middle">Mar</text>
-    <rect x="128.09" y="127.78" width="22" height="37.22" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="139.09" y="122.78" class="sub" text-anchor="middle">153</text>
+    <rect x="128.09" y="129.69" width="22" height="35.31" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="139.09" y="124.69" class="sub" text-anchor="middle">153</text>
     <text x="139.09" y="183" class="sub" text-anchor="middle">Apr</text>
-    <rect x="162.45" y="157.95" width="22" height="7.05" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="173.45" y="152.95" class="sub" text-anchor="middle">29</text>
+    <rect x="162.45" y="158.31" width="22" height="6.69" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="173.45" y="153.31" class="sub" text-anchor="middle">29</text>
     <text x="173.45" y="183" class="sub" text-anchor="middle">May</text>
-    <rect x="196.82" y="135.81" width="22" height="29.19" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="207.82" y="130.81" class="sub" text-anchor="middle">120</text>
+    <rect x="196.82" y="137.31" width="22" height="27.69" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="207.82" y="132.31" class="sub" text-anchor="middle">120</text>
     <text x="207.82" y="183" class="sub" text-anchor="middle">Jun</text>
-    <rect x="231.18" y="150.16" width="22" height="14.84" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="242.18" y="145.16" class="sub" text-anchor="middle">61</text>
+    <rect x="231.18" y="150.92" width="22" height="14.08" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="242.18" y="145.92" class="sub" text-anchor="middle">61</text>
     <text x="242.18" y="183" class="sub" text-anchor="middle">Jul</text>
-    <rect x="265.55" y="152.35" width="22" height="12.65" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="276.55" y="147.35" class="sub" text-anchor="middle">52</text>
+    <rect x="265.55" y="153.00" width="22" height="12.00" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="276.55" y="148.00" class="sub" text-anchor="middle">52</text>
     <text x="276.55" y="183" class="sub" text-anchor="middle">Aug</text>
-    <rect x="299.91" y="149.43" width="22" height="15.57" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="310.91" y="144.43" class="sub" text-anchor="middle">64</text>
+    <rect x="299.91" y="150.23" width="22" height="14.77" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="310.91" y="145.23" class="sub" text-anchor="middle">64</text>
     <text x="310.91" y="183" class="sub" text-anchor="middle">Sep</text>
-    <rect x="334.27" y="147.00" width="22" height="18.00" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="345.27" y="142.00" class="sub" text-anchor="middle">74</text>
+    <rect x="334.27" y="147.92" width="22" height="17.08" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="345.27" y="142.92" class="sub" text-anchor="middle">74</text>
     <text x="345.27" y="183" class="sub" text-anchor="middle">Oct</text>
-    <rect x="368.64" y="145.05" width="22" height="19.95" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="379.64" y="140.05" class="sub" text-anchor="middle">82</text>
+    <rect x="368.64" y="146.08" width="22" height="18.92" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="379.64" y="141.08" class="sub" text-anchor="middle">82</text>
     <text x="379.64" y="183" class="sub" text-anchor="middle">Nov</text>
     <rect x="403.00" y="75.00" width="22" height="90.00" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="414.00" y="70.00" class="sub" text-anchor="middle">370</text>
+    <text x="414.00" y="70.00" class="sub" text-anchor="middle">390</text>
     <text x="414.00" y="183" class="sub" text-anchor="middle">Dec</text>
   </g>
 </svg>

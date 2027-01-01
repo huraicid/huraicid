@@ -12,23 +12,23 @@
   <text x="25" y="35" class="head">Most Used Languages</text>
   <clipPath id="bar"><rect x="25" y="52" width="400" height="8" rx="4"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="25.00" y="52" width="278.47" height="8" fill="#e34c26"/>
-    <rect x="303.47" y="52" width="43.99" height="8" fill="#3178c6"/>
-    <rect x="347.46" y="52" width="23.65" height="8" fill="#b07219"/>
-    <rect x="371.11" y="52" width="18.46" height="8" fill="#41b883"/>
-    <rect x="389.57" y="52" width="10.06" height="8" fill="#f1e05a"/>
-    <rect x="399.63" y="52" width="9.73" height="8" fill="#3572A5"/>
-    <rect x="409.36" y="52" width="15.64" height="8" fill="#8b949e"/>
+    <rect x="25.00" y="52" width="276.46" height="8" fill="#e34c26"/>
+    <rect x="301.46" y="52" width="46.33" height="8" fill="#3178c6"/>
+    <rect x="347.79" y="52" width="23.48" height="8" fill="#b07219"/>
+    <rect x="371.27" y="52" width="18.61" height="8" fill="#41b883"/>
+    <rect x="389.88" y="52" width="9.92" height="8" fill="#f1e05a"/>
+    <rect x="399.80" y="52" width="9.66" height="8" fill="#3572A5"/>
+    <rect x="409.46" y="52" width="15.54" height="8" fill="#8b949e"/>
   </g>
   <g>
     <circle cx="30" cy="86" r="5" fill="#e34c26"/>
-    <text x="43" y="90" class="label">HTML <tspan class="value">69.6%</tspan></text>
+    <text x="43" y="90" class="label">HTML <tspan class="value">69.1%</tspan></text>
     <circle cx="230" cy="86" r="5" fill="#3178c6"/>
-    <text x="243" y="90" class="label">TypeScript <tspan class="value">11.0%</tspan></text>
+    <text x="243" y="90" class="label">TypeScript <tspan class="value">11.6%</tspan></text>
     <circle cx="30" cy="110" r="5" fill="#b07219"/>
     <text x="43" y="114" class="label">Java <tspan class="value">5.9%</tspan></text>
     <circle cx="230" cy="110" r="5" fill="#41b883"/>
-    <text x="243" y="114" class="label">Vue <tspan class="value">4.6%</tspan></text>
+    <text x="243" y="114" class="label">Vue <tspan class="value">4.7%</tspan></text>
     <circle cx="30" cy="134" r="5" fill="#f1e05a"/>
     <text x="43" y="138" class="label">JavaScript <tspan class="value">2.5%</tspan></text>
     <circle cx="230" cy="134" r="5" fill="#3572A5"/>

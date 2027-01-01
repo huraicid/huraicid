@@ -44,8 +44,8 @@
     <rect x="368.64" y="75.00" width="22" height="90.00" rx="2" fill="#70a5fd" fill-opacity="1"/>
     <text x="379.64" y="70.00" class="sub" text-anchor="middle">458</text>
     <text x="379.64" y="183" class="sub" text-anchor="middle">Dec</text>
-    <rect x="403.00" y="163.00" width="22" height="2.00" rx="2" fill="#70a5fd" fill-opacity="1"/>
-    <text x="414.00" y="158.00" class="sub" text-anchor="middle">4</text>
+    <rect x="403.00" y="154.19" width="22" height="10.81" rx="2" fill="#70a5fd" fill-opacity="1"/>
+    <text x="414.00" y="149.19" class="sub" text-anchor="middle">55</text>
     <text x="414.00" y="183" class="sub" text-anchor="middle">Jan</text>
   </g>
 </svg>
